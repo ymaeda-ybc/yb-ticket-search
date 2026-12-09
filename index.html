@@ -567,7 +567,7 @@
     stroke-linejoin: round;
     pointer-events: none;
   }
-  /* 3F Royale Lounge の階下（2F）を通過するトンネル／アンダーパス表現用スタイル */
+  /* GATE 5 〜 2F体育室入口までの階下トンネル／アンダーパス表現用スタイル */
   .nav-route-underpass-casing {
     fill: none;
     stroke: rgba(148, 163, 184, 0.36);
@@ -955,7 +955,7 @@
             </filter>
           </defs>
 
-          <!-- 0. ベクター建築フロアマップ（v16：2F車いす席8席（2-階段-4-階段-2）追加 ＆ VIPエンド背景ブロック動的ジャストフィット版） -->
+          <!-- 0. ベクター建築フロアマップ（v17：体育室下端引き上げによるVIPラウンジ重なり解消 ＆ A西側トイレ最短化 ＆ GATE5〜体育室トンネル対応） -->
           <g id="concourse-bg-layer">
             <!-- 建物外形シルエット -->
             <polygon points="
@@ -988,28 +988,28 @@
             <rect x="142.0" y="-1.5" width="9.0" height="6.1" fill="url(#stairs-h)" stroke="#64748b" stroke-width="0.32"/>
             <text x="110" y="-8.5" font-size="1.95" fill="#475569" font-weight="bold" text-anchor="middle">バック側連絡通路（GATE 10 ⇔ バックA裏通路 ⇔ GATE 11 ⇔ 2F 体育室）</text>
 
-            <!-- 東側：2F 体育室 -->
+            <!-- ★ 東側：2F 体育室（3F Royale Lounge と絶対に重ならないよう南壁と下側入口を Y=76.0 へ引き上げ！） -->
             <g id="gymnastic-room-vector">
-              <rect x="218.0" y="4.6" width="6.0" height="83.4" fill="#e2e8f0" stroke="#475569" stroke-width="0.65"/>
-              <rect x="224" y="-2.0" width="38" height="90.0" fill="#eef2ff" stroke="#3730a3" stroke-width="0.75"/>
+              <rect x="218.0" y="4.6" width="6.0" height="71.4" fill="#e2e8f0" stroke="#475569" stroke-width="0.65"/>
+              <rect x="224" y="-2.0" width="38" height="78.0" fill="#eef2ff" stroke="#3730a3" stroke-width="0.75"/>
 
-              <!-- ① 左上入場口 -->
+              <!-- ① 左上入場口（GATE 11側 北通路直進 Y=1.5） -->
               <line x1="224" y1="-1.0" x2="224" y2="4.0" stroke="#eef2ff" stroke-width="1.6"/>
               <path d="M 224,-1.0 A 2.5,2.5 0 0 1 226.5,1.5" fill="none" stroke="#4f46e5" stroke-width="0.38"/>
               <path d="M 224,4.0 A 2.5,2.5 0 0 0 226.5,1.5" fill="none" stroke="#4f46e5" stroke-width="0.38"/>
               <text x="234.5" y="2.1" font-size="1.35" fill="#3730a3" font-weight="bold" text-anchor="middle">入口(GATE11側)</text>
 
-              <!-- ② 下側入場口（2Fロビー側） -->
-              <line x1="236" y1="88" x2="250" y2="88" stroke="#eef2ff" stroke-width="1.5"/>
-              <path d="M 236,88 A 5.5,5.5 0 0 1 241.5,82.5" fill="none" stroke="#4f46e5" stroke-width="0.4"/>
-              <path d="M 250,88 A 5.5,5.5 0 0 0 244.5,82.5" fill="none" stroke="#4f46e5" stroke-width="0.4"/>
-              <line x1="241.5" y1="88" x2="241.5" y2="82.5" stroke="#4f46e5" stroke-width="0.4"/>
-              <line x1="244.5" y1="88" x2="244.5" y2="82.5" stroke="#4f46e5" stroke-width="0.4"/>
-              <text x="243" y="92.2" font-size="1.45" fill="#3730a3" font-weight="bold" text-anchor="middle">体育室入口(2Fロビー側)</text>
+              <!-- ② 下側入場口（2Fロビー側：Y=76.0 に引き上げ、ラベルも Y=79.5 でVIPラウンジ北壁と綺麗に分離！） -->
+              <line x1="236" y1="76.0" x2="250" y2="76.0" stroke="#eef2ff" stroke-width="1.5"/>
+              <path d="M 236,76.0 A 5.5,5.5 0 0 1 241.5,70.5" fill="none" stroke="#4f46e5" stroke-width="0.4"/>
+              <path d="M 250,76.0 A 5.5,5.5 0 0 0 244.5,70.5" fill="none" stroke="#4f46e5" stroke-width="0.4"/>
+              <line x1="241.5" y1="76.0" x2="241.5" y2="70.5" stroke="#4f46e5" stroke-width="0.4"/>
+              <line x1="244.5" y1="76.0" x2="244.5" y2="70.5" stroke="#4f46e5" stroke-width="0.4"/>
+              <text x="243" y="79.5" font-size="1.4" fill="#3730a3" font-weight="bold" text-anchor="middle">体育室入口(2Fロビー側)</text>
 
-              <text x="243" y="40" font-size="2.7" fill="#312e81" font-weight="800" text-anchor="middle">2F 体育室</text>
-              <text x="243" y="45.2" font-size="1.55" fill="#4338ca" font-weight="bold" text-anchor="middle">オフィシャルグッズ売場</text>
-              <text x="243" y="48.8" font-size="1.35" fill="#4f46e5" font-weight="bold" text-anchor="middle">特設・スポンサーブース</text>
+              <text x="243" y="32.5" font-size="2.7" fill="#312e81" font-weight="800" text-anchor="middle">2F 体育室</text>
+              <text x="243" y="37.7" font-size="1.55" fill="#4338ca" font-weight="bold" text-anchor="middle">オフィシャルグッズ売場</text>
+              <text x="243" y="41.3" font-size="1.35" fill="#4f46e5" font-weight="bold" text-anchor="middle">特設・スポンサーブース</text>
             </g>
 
             <!-- 1Fアリーナ床面 -->
@@ -1030,7 +1030,7 @@
               <polyline points="23.0,1.5 23.0,88.0 53.1,111.5 166.9,111.5 197.0,88.0 197.0,1.5" stroke="#64748b" stroke-width="0.35"/>
             </g>
 
-            <!-- 座席ブロック下地輪郭（東側2FメインコーナーC背面に「車いす席デッキ下地」も動的描画） -->
+            <!-- 座席ブロック下地輪郭 -->
             <g id="seat-block-underlay" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.32" stroke-linejoin="round" pointer-events="none">
               <rect x="76.5" y="5.2" width="67.0" height="13.6" rx="0.7"/>
               <polygon points="157.0,25.0 177.0,25.0 177.0,69.2 157.0,65.2"/>
@@ -1195,8 +1195,8 @@
                 23.0,143.2
                 177.0,143.2
                 218.2,111.0
-                218.2,92.0
-                261.0,92.0
+                218.2,84.0
+                261.0,84.0
                 261.0,153.5
                 23.0,153.5
               " fill="#fdfbf7" stroke="#ca8a04" stroke-width="0.7" stroke-linejoin="round"/>
@@ -1204,7 +1204,7 @@
               <!-- 斜めソファ＆カウンター席下地 -->
               <polygon points="180.0,127.2 207.7,105.6 213.5,113.1 185.9,134.7" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.35"/>
 
-              <!-- ★ 東エンド裏の縦カウンター席下地：座席座標と1ミリのズレもないよう後半JSで動的フィット描画！ -->
+              <!-- 東エンド裏の縦カウンター席下地（後半JSで実座席に動的ジャストフィット） -->
               <g id="vip-east-counter-underlay"></g>
 
               <!-- 3FメインサイドG右半分の水平カウンター席下地（6席＋6席） -->
@@ -1253,7 +1253,7 @@
           <!-- 6. 動的補助レイヤー（階下トイレ・立体アンダーパス案内バッジ） -->
           <g id="under-3f-toilet-dynamic-layer"></g>
 
-          <!-- 7. ナビ動線（地上実線破線 ＆ 3Fラウンジ階下アンダーパス透過点線）レイヤー -->
+          <!-- 7. ナビ動線（地上実線破線 ＆ GATE5〜体育室入口トンネル透過点線）レイヤー -->
           <g id="route-layer"></g>
 
           <!-- 8. ターゲット吹き出し＆ピンレイヤー -->
@@ -1338,7 +1338,7 @@ const RAW_SEATS = [["1F","アリーナサイドSS","1","1",141.0,69.0,0],["1F","
 const BLOCK_CENTERS = [{"f":"1F","b":"アリーナサイドSS","x":107.5,"y":70.5},{"f":"1F","b":"エンドB","x":167.4,"y":44.9},{"f":"1F","b":"エンドD","x":52.6,"y":44.9},{"f":"1F","b":"コートエンドS","x":150.5,"y":49.5},{"f":"1F","b":"コートエンドSS","x":146.5,"y":46.5},{"f":"1F","b":"コートエンドS","x":70.5,"y":49.5},{"f":"1F","b":"コートエンドSS","x":75.5,"y":46.5},{"f":"1F","b":"バックA","x":107.5,"y":12.0},{"f":"1F","b":"ベンチ横SS","x":108.5,"y":25.0},{"f":"1F","b":"メインC","x":107.5,"y":84.4},{"f":"2F","b":"エンドB","x":185.0,"y":46.0},{"f":"2F","b":"エンドD","x":35.0,"y":45.6},{"f":"2F","b":"メインコーナーC","x":35.5,"y":86.0},{"f":"2F","b":"メインコーナーC","x":180.5,"y":86.0},{"f":"2F","b":"メインセンターC","x":107.4,"y":101.8},{"f":"3F","b":"エンドE","x":200.8,"y":50.7},{"f":"3F","b":"エンドF","x":204.0,"y":74.8},{"f":"3F","b":"エンドK","x":18.9,"y":73.8},{"f":"3F","b":"エンドL","x":18.9,"y":40.1},{"f":"3F","b":"メインコーナーJ","x":23.6,"y":114.2},{"f":"3F","b":"メインサイドG","x":155.2,"y":127.7},{"f":"3F","b":"メインサイドI","x":58.9,"y":127.6},{"f":"3F","b":"メインセンターH","x":106.9,"y":124.3},{"f":"VIP","b":"カウンター","x":191.6,"y":130.9},{"f":"VIP","b":"ソファ","x":190.2,"y":115.3}];
 
 // ==========================================
-// 1.5 座席データ変換 ＋ 2F車いす席(1〜8番)生成 ＋ VIP東エンド背景動的フィット (v16)
+// 1.5 座席データ変換 ＋ 2F車いす席(1〜8番)生成 ＋ VIP東エンド背景動的フィット (v17)
 // ==========================================
 function buildTransformedSeats(rawList) {
   const result = [];
@@ -1481,7 +1481,7 @@ function buildTransformedSeats(rawList) {
   const ux = Math.cos(38 * Math.PI / 180);
   const uy = Math.sin(38 * Math.PI / 180);
 
-  // ★ VIP東エンド裏の縦カウンター席：実座席のY座標範囲に1ミリのズレもなく背景ブロック＆ラウンジ壁を動的フィット！
+  // VIP東エンド裏の縦カウンター席：実座席のY座標範囲にジャストフィットさせつつ、引き上げた2F体育室（下端Y=76.0・ラベルY=79.5）と絶対に重ならないようラウンジ北壁を整える
   const vipEastUnderlay = document.getElementById("vip-east-counter-underlay");
   if (vipEastCounterList.length > 0 && vipEastUnderlay) {
     const ys = vipEastCounterList.map(s => s.y);
@@ -1493,8 +1493,8 @@ function buildTransformedSeats(rawList) {
     vipEastUnderlay.innerHTML = `<rect x="214.6" y="${rectY}" width="2.8" height="${rectH}" rx="0.4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.3"/>`;
 
     const loungePoly = document.getElementById("vip-lounge-floor-poly");
-    if (loungePoly && minY - 2.2 < 92.0) {
-      const topWallY = Number((minY - 2.2).toFixed(1));
+    if (loungePoly) {
+      const topWallY = Number(Math.max(82.5, Math.min(92.0, minY - 2.0)).toFixed(1));
       loungePoly.setAttribute("points", `23.0,143.2 177.0,143.2 218.2,111.0 218.2,${topWallY} 261.0,${topWallY} 261.0,153.5 23.0,153.5`);
     }
   }
@@ -1630,17 +1630,15 @@ function buildTransformedSeats(rawList) {
     });
   });
 
-  // ★ B2) 東側2FメインコーナーCの斜め4列のすぐ後ろに「2F ／ 車いす ／ 1列 ／ 1〜8番」を生成！
-  // 配置ルール：ホーム側（右上）から「2席(1,2) ➔ 階段1 ➔ 4席(3,4 & 5,6) ➔ 階段2 ➔ 2席(7,8)」
+  // B2) 東側2FメインコーナーC背面の「2F ／ 車いす ／ 1列 ／ 1〜8番」（2席→階段→4席→階段→2席）
   if (!hasRawWheelchair) {
-    const wcColIdx = 4.05; // 斜め4列(colIdx=0..3)のすぐ後ろの列ライン
-    const xBendW = 39.2 - wcColIdx * 2.12; // 30.61
-    const yBend  = 82.0 + wcColIdx * (2.12 * 0.4877); // 86.19
-    const sStair1 = (44.7 - xBendW) * ux + (86.9 - yBend) * uy; // 上側階段位置 (~11.54)
-    const sStair2 = (51.2 - xBendW) * ux + (92.0 - yBend) * uy; // 下側階段位置 (~19.80)
+    const wcColIdx = 4.05;
+    const xBendW = 39.2 - wcColIdx * 2.12;
+    const yBend  = 82.0 + wcColIdx * (2.12 * 0.4877);
+    const sStair1 = (44.7 - xBendW) * ux + (86.9 - yBend) * uy;
+    const sStair2 = (51.2 - xBendW) * ux + (92.0 - yBend) * uy;
     const midBetweenStairs = (sStair1 + sStair2) / 2;
 
-    // ペア内間隔 1.32、中央4席の2ペア間ギャップ 2.55 で添付図面通りに整列
     const wcDistList = [
       { n: "1", dist: sStair1 - 3.65 },
       { n: "2", dist: sStair1 - 2.33 },
@@ -1670,14 +1668,11 @@ function buildTransformedSeats(rawList) {
       });
     });
 
-    // 車いす席3区画（2席・4席・2席）の専用デッキ下地を描画（階段通路はしっかり空ける）
     const wcUnderlay = document.getElementById("wheelchair-underlay-dynamic");
     if (wcUnderlay) {
       const mkBoxPoly = (dStart, dEnd) => {
         const nIn = -1.05, nOut = 1.15;
-        const pts = [
-          [dStart, nIn], [dEnd, nIn], [dEnd, nOut], [dStart, nOut]
-        ].map(([d, nOff]) => {
+        const pts = [[dStart, nIn], [dEnd, nIn], [dEnd, nOut], [dStart, nOut]].map(([d, nOff]) => {
           const wx = xBendW + d * ux - nOff * uy;
           const wy = yBend  + d * uy + nOff * ux;
           return `${(220.0 - wx).toFixed(2)},${wy.toFixed(2)}`;
@@ -1869,21 +1864,22 @@ const ENTRANCE_GATES = {
   }
 };
 
+// ★ グッズ売場アイコンも引き上げた体育室の中央（Y=50.0）へ配置！
 const VENUE_FACILITIES = [
   { id: "shop-1", nodeId: "FAC_SHOP1", type: "food", iconKind: "food", name: "ショップ1（2F GATE5・6間）", floor: "2F", x: 158, y: 150.1, desc: "2F通路（GATE 5・6の間）にある飲食売店です。" },
   { id: "shop-2", nodeId: "FAC_SHOP2", type: "food", iconKind: "food", name: "ショップ2（2F GATE6・7間）", floor: "2F", x: 110, y: 150.1, desc: "2F通路の中央（GATE 6・7の間）にある大きな飲食売店です。" },
   { id: "lounge-cafe", nodeId: "FAC_CAFE", type: "food", iconKind: "cafe", name: "ラウンジカフェ（2Fロビー）", floor: "2F", x: 234, y: 144.5, desc: "2Fロビー（GATE 5手前）にあるカフェ飲食スペースです。" },
-  { id: "goods-gym", nodeId: "FAC_GOODS", type: "goods", iconKind: "goods", name: "オフィシャルグッズ売場・特設＆スポンサーブース（2F 体育室）", floor: "2F", showInVip: true, x: 243, y: 58, desc: "2F「体育室」内にオフィシャルグッズ売場および特設・スポンサーブースがあります。2Fロビー側（下側入口）またはバック側通路を東へ直進した左上入口からお入りいただけます。" },
+  { id: "goods-gym", nodeId: "FAC_GOODS", type: "goods", iconKind: "goods", name: "オフィシャルグッズ売場・特設＆スポンサーブース（2F 体育室）", floor: "2F", showInVip: true, x: 243, y: 50, desc: "2F「体育室」内にオフィシャルグッズ売場および特設・スポンサーブースがあります。2Fロビー側（下側入口）またはバック側通路を東へ直進した左上入口からお入りいただけます。" },
   { id: "lounge-75", nodeId: "FAC_75LOUNGE", type: "food", iconKind: "wine", name: "75Lounge（飲み放題ラウンジ）", floor: "1F", x: 96, y: 159.2, desc: "1Fアリーナエントランス内にある専用ラウンジ「75Lounge」です（SS席限定）。" },
   { id: "wc-1f-foyer", nodeId: "FAC_WC_1F", type: "toilet", iconKind: "toilet", name: "1F トイレ（75Lounge内）", floor: "1F", x: 117, y: 159.2, desc: "75Lounge内にあるトイレです。" },
   { id: "wc-3f-vip", nodeId: "FAC_VIP_WC", type: "toilet", iconKind: "toilet", name: "3F VIP専用トイレ（Royale Lounge内）", floor: "3F VIP", showInVip: true, x: 252.0, y: 122.2, desc: "3F Royale Lounge内（ビュッフェ横）にあるVIP専用のトイレです。" },
-  { id: "wc-2f-ne", nodeId: "FAC_WC_NE", type: "toilet", iconKind: "toilet", name: "2F 東奥トイレ（GATE 11付近）", floor: "2F", x: 203.5, y: 1.5, desc: "GATE 11付近のバック側通路沿いにあるトイレです。バックA・エンドB・エンドEから便利です。" },
+  { id: "wc-2f-ne", nodeId: "FAC_WC_NE", type: "toilet", iconKind: "toilet", name: "2F 東奥トイレ（GATE 11付近）", floor: "2F", x: 203.5, y: 1.5, desc: "GATE 11付近のバック側通路沿いにあるトイレです。バックA東側・エンドB・エンドEから便利です。" },
   { id: "wc-2f-center", nodeId: "FAC_WC_C", type: "toilet", iconKind: "toilet", name: "2F 南西通路トイレ（GATE 7・8間）", floor: "2F", x: 61.5, y: 147.0, desc: "2F通路（GATE 7・8の間）にある多目的対応トイレです。" },
   { id: "wc-2f-sw", nodeId: "FAC_WC_SW", type: "toilet", iconKind: "toilet", name: "2F コーナー外周トイレ（GATE 8・9間）", floor: "2F", x: 9.2, y: 127.5, desc: "GATE 8・9間の斜め外壁沿いにある2Fトイレです。" },
   { id: "wc-2f-east-f", nodeId: "FAC_WC_EF1", type: "toilet", iconKind: "toilet", name: "2F 東通路トイレ（3F F席階下・B裏）", floor: "2F（3F F席階下）", under3fSeat: true, x: 210, y: 76, desc: "3FエンドF席の階下にあるトイレです。東側の会場内2F通路から段差なくご利用いただけます。" },
   { id: "wc-2f-east-e", nodeId: "FAC_WC_EF2", type: "toilet", iconKind: "toilet", name: "2F 東通路トイレ（3F E席階下・B裏）", floor: "2F（3F E席階下）", under3fSeat: true, x: 210, y: 40, desc: "3FエンドE席の階下にあるトイレです。東側の会場内2F通路からご利用いただけます。" },
-  { id: "wc-2f-west-k", nodeId: "FAC_WC_KL1", type: "toilet", iconKind: "toilet", name: "2F 西通路トイレ（3F K席階下・D裏）", floor: "2F（3F K席階下）", under3fSeat: true, x: 8, y: 74, desc: "3FエンドK席の階下にあるトイレです。" },
-  { id: "wc-2f-west-l", nodeId: "FAC_WC_KL2", type: "toilet", iconKind: "toilet", name: "2F 西通路奥トイレ（3F L席階下・D裏）", floor: "2F（3F L席階下）", under3fSeat: true, x: 8, y: 34, desc: "3FエンドL席の階下にあるトイレです。" }
+  { id: "wc-2f-west-k", nodeId: "FAC_WC_KL1", type: "toilet", iconKind: "toilet", name: "2F 西通路トイレ（3F K席階下・D裏）", floor: "2F（3F K席階下）", under3fSeat: true, x: 11, y: 74, desc: "3FエンドK席の階下にあるトイレです。西側の会場内2F通路から直接ご利用いただけます。" },
+  { id: "wc-2f-west-l", nodeId: "FAC_WC_KL2", type: "toilet", iconKind: "toilet", name: "2F 西通路奥トイレ（3F L席階下・D裏）", floor: "2F（3F L席階下）", under3fSeat: true, x: 11, y: 34, desc: "3FエンドL席の階下にあるトイレです。西側の会場内2F通路から直接ご利用いただけ、バックA西側やエンドD・Lから便利です。" }
 ];
 
 const VENUE_SPOTS = [
@@ -1930,13 +1926,13 @@ function buildNavigationGraph() {
   addNavEdge("FAC_WC_1F",    "ESC_1F_WEST");
   addNavEdge("ESC_1F_WEST",  "ESC_2F_EAST", 1.15);
 
-  // B. 2F メインエントランス ➔ 2Fロビー ➔ FCブース／カフェ／体育室下側入口
+  // B. 2F メインエントランス ➔ 2Fロビー ➔ FCブース／カフェ／体育室下側入口（Y=76.0へ引き上げ！）
   addNavNode("ENT_2F_MAIN",  202.0, 188.5);
   addNavNode("LOBBY_2F_S",   202.0, 161.5);
   addNavNode("FAC_FC_BOOTH", 234.5, 161.5);
   addNavNode("CON_LOBBY_N",  196.5, 145.5);
   addNavNode("CON_LOBBY_E",  214.0, 141.0);
-  addNavNode("LOBBY_GYM_S",  236.0, 118.0);
+  addNavNode("LOBBY_GYM_S",  236.0, 108.0);
   addNavNode("FAC_CAFE",     234.0, 144.5);
 
   // 2F 南〜西外周通路
@@ -1955,9 +1951,9 @@ function buildNavigationGraph() {
   addNavNode("CON_W_110",  -3.5,  110.0);
   addNavNode("CON_W_94",   -3.5,  94.0);
   addNavNode("CON_W_74",   -3.5,  74.0);
-  addNavNode("FAC_WC_KL1", 8.0,   74.0);
+  addNavNode("FAC_WC_KL1", 11.0,  74.0);
   addNavNode("CON_W_34",   -3.5,  34.0);
-  addNavNode("FAC_WC_KL2", 8.0,   34.0);
+  addNavNode("FAC_WC_KL2", 11.0,  34.0);
   addNavNode("CON_W_10",   -3.5,  11.0);
 
   addNavEdge("ENT_1F_EV",   "EV_2F_OUT");
@@ -1988,7 +1984,7 @@ function buildNavigationGraph() {
   addNavEdge("CON_W_74",  "FAC_WC_KL1");
   addNavEdge("CON_W_34",  "FAC_WC_KL2");
 
-  // B2. 北側一直線通路（Y=1.5）＆ 2F体育室
+  // B2. 北側一直線通路（Y=1.5）＆ 2F体育室（下側入口 GYM_DOOR_S を引き上げた南壁 Y=76.0 に一致！）
   addNavNode("NORTH_2F_W",   23.0,  1.5);
   addNavNode("BACK_ST_W",    72.5,  1.5);
   addNavNode("BACK_85",      85.0,  1.5);
@@ -2000,8 +1996,8 @@ function buildNavigationGraph() {
   addNavNode("FAC_WC_NE",    203.5, 1.5);
   addNavNode("GYM_DOOR_NW",  224.0, 1.5);
   addNavNode("GYM_IN_N",     243.0, 1.5);
-  addNavNode("GYM_DOOR_S",   243.0, 90.0);
-  addNavNode("FAC_GOODS",    243.0, 58.0);
+  addNavNode("GYM_DOOR_S",   243.0, 76.0); // ★ 引き上げた2F体育室南壁入口そのものの座標！
+  addNavNode("FAC_GOODS",    243.0, 50.0); // ★ 体育室内グッズ売場ピン
   addNavNode("FAC_WC_EF1",   210.0, 76.0);
   addNavNode("FAC_WC_EF2",   210.0, 40.0);
 
@@ -2031,7 +2027,7 @@ function buildNavigationGraph() {
   addNavEdge("FRONT_A_110", "FRONT_A_118");
   addNavEdge("FRONT_A_118", "FRONT_A_135");
 
-  // C. 会場内の「2F・3F間 デッキ周回通路」（南東車いす席背面ノード DECK_SE_190 / 183 / 179 / 176 / 171 を緻密化）
+  // C. 会場内の「2F・3F間 デッキ周回通路」
   addNavNode("GATE_5",      190.0, 114.0);
   addNavNode("DECK_E_88",   197.0, 88.0);
   addNavNode("DECK_SE_190", 190.1, 93.4);
@@ -2101,17 +2097,20 @@ function buildNavigationGraph() {
   addNavEdge("DECK_E_76", "FAC_WC_EF1");
   addNavEdge("DECK_E_40", "FAC_WC_EF2");
 
-  // 西側デッキ通路
+  // ★ 西側デッキ通路：東側と対称に DECK_W_74 (Y=74.0) ＆ DECK_W_34 (Y=34.0) を追加し、3F K・L階下トイレへ直接接続！
+  // これにより 1F バックA（西側）のお席からは左階段を上がってすぐの「3F L席階下トイレ（FAC_WC_KL2）」が最短になる！
   addNavNode("DECK_SW_43", 43.2, 103.8);
   addNavNode("DECK_SW_37", 36.8, 98.8);
   addNavNode("DECK_SW_29", 29.2, 92.8);
   addNavNode("DECK_W_88",  23.0, 88.0);
   addNavNode("GATE_9",     12.8, 94.0);
+  addNavNode("DECK_W_74",  23.0, 74.0);
   addNavNode("DECK_W_73",  23.0, 73.5);
   addNavNode("DECK_W_712", 23.0, 71.2);
   addNavNode("DECK_W_57",  23.0, 57.0);
   addNavNode("DECK_W_39",  23.0, 39.0);
   addNavNode("DECK_W_38",  23.0, 38.0);
+  addNavNode("DECK_W_34",  23.0, 34.0);
   addNavNode("DECK_W_198", 23.0, 19.8);
   addNavNode("GATE_10",    23.0, 11.0);
 
@@ -2125,13 +2124,15 @@ function buildNavigationGraph() {
   addNavEdge("GATE_9",     "CON_W_94", 1.15);
 
   const westDeckChain = [
-    "DECK_W_88", "DECK_W_73", "DECK_W_712", "DECK_W_57",
-    "DECK_W_39", "DECK_W_38", "DECK_W_198", "GATE_10", "NORTH_2F_W"
+    "DECK_W_88", "DECK_W_74", "DECK_W_73", "DECK_W_712", "DECK_W_57",
+    "DECK_W_39", "DECK_W_38", "DECK_W_34", "DECK_W_198", "GATE_10", "NORTH_2F_W"
   ];
   for (let i = 0; i < westDeckChain.length - 1; i++) {
     addNavEdge(westDeckChain[i], westDeckChain[i + 1]);
   }
-  addNavEdge("GATE_10", "CON_W_10");
+  addNavEdge("DECK_W_74", "FAC_WC_KL1");
+  addNavEdge("DECK_W_34", "FAC_WC_KL2");
+  addNavEdge("GATE_10",   "CON_W_10");
 
   // D. 3F席間階段ネットワーク
   addNavNode("ST3F_G_E_BASE", 160.0, 114.2);
@@ -2345,19 +2346,10 @@ function getSeatAccessConnector(seat) {
   const f = seat.f, b = seat.b, r = Number(seat.r) || 1;
   const ux = Math.cos(38 * Math.PI / 180), uy = Math.sin(38 * Math.PI / 180);
 
-  // ★ 2F 車いす席（1〜8番）：2F南東デッキ通路から階段ゼロ・オーバーシュートなしで座席真後ろへ直結！
   if (seat.isWheelchair || b.includes("車いす")) {
-    const backPt = [
-      Number((seat.x + 2.3 * uy).toFixed(2)),
-      Number((seat.y + 2.3 * ux).toFixed(2))
-    ];
+    const backPt = [Number((seat.x + 2.3 * uy).toFixed(2)), Number((seat.y + 2.3 * ux).toFixed(2))];
     const seNodes = ["GATE_5_SUB", "DECK_SE_171", "DECK_SE_176", "DECK_SE_179", "DECK_SE_183", "DECK_SE_190", "DECK_E_88"];
-    const bracket = findBracketingNodes1D(backPt[0], seNodes, "x");
-    return {
-      nodeIds: bracket,
-      localPts: [backPt, [seat.x, seat.y]],
-      aisleLabel: "2F 車いす席 フラットデッキ通路（段差なし）"
-    };
+    return { nodeIds: findBracketingNodes1D(backPt[0], seNodes, "x"), localPts: [backPt, [seat.x, seat.y]], aisleLabel: "2F 車いす席 フラットデッキ通路（段差なし）" };
   }
 
   if (f === "VIP") {
@@ -2543,7 +2535,6 @@ function computeEntranceToSeatNavigation(seat) {
       if (res.distance + tailDist < bestDist) { bestDist = res.distance + tailDist; bestNodePath = res.path; }
     });
   } else if (isWC) {
-    // 車いす席：1F左手のEVから2F外周コンコースを東へ進み、 반드시2Fロビー正面の「GATE 5」を通って段差ゼロでお席背面へ
     passGateId = "GATE_5";
     const blockMidGates = new Set(["GATE_5_SUB", "GATE_6", "GATE_7", "GATE_8", "GATE_9"]);
     const leg1 = findShortestNodePath("ENT_1F_EV", "GATE_5", false, blockMidGates);
@@ -2679,7 +2670,6 @@ seats.forEach((s) => {
   rect.appendChild(title);
   g.appendChild(rect);
 
-  // 車いす席には拡大しても美しく見えるミニ車いすピクトグラムを刻印
   if (s.isWheelchair) {
     const wcIcon = document.createElementNS("http://www.w3.org/2000/svg", "g");
     wcIcon.setAttribute("class", "wheelchair-glyph");
@@ -2710,7 +2700,7 @@ seats.forEach((s) => {
 });
 seatsLayer.appendChild(frag);
 
-// ブロック名ラベル生成（＋ 2F 車いすラベル追加）
+// ブロック名ラベル生成
 const labelFrag = document.createDocumentFragment();
 const blockLabelElements = [];
 let benchLabelRendered = false;
@@ -3127,41 +3117,8 @@ function updateGateAndNavigationUI() {
 }
 
 // ==========================================
-// 4.9 VIP(3F)➔グッズ売場(2F) アンダーパス立体描画エンジン
+// 4.9 ★ VIP席 ➔ グッズ売場(2F体育室)：GATE 5 から 体育室入口(GYM_DOOR_S) までを完全トンネル描画するエンジン
 // ==========================================
-const VIP_LOUNGE_POLY = [[23.0, 143.2], [177.0, 143.2], [218.2, 111.0], [218.2, 92.0], [261.0, 92.0], [261.0, 153.5], [23.0, 153.5]];
-
-function isPointInPolygon(pt, poly) {
-  let inside = false;
-  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
-    const xi = poly[i][0], yi = poly[i][1], xj = poly[j][0], yj = poly[j][1];
-    if (((yi > pt[1]) !== (yj > pt[1])) && (pt[0] < (xj - xi) * (pt[1] - yi) / ((yj - yi) || 1e-9) + xi)) inside = !inside;
-  }
-  return inside;
-}
-
-function splitPolylineByPolygon(pts, poly) {
-  if (!pts || pts.length < 2) return [];
-  const runs = [];
-  let curUnder = null, curPts = [];
-  for (let i = 0; i < pts.length - 1; i++) {
-    const p1 = pts[i], p2 = pts[i + 1];
-    const steps = Math.max(1, Math.ceil(Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) / 0.8));
-    for (let s = 0; s <= steps; s++) {
-      if (i > 0 && s === 0) continue;
-      const t = s / steps;
-      const px = Number((p1[0] + (p2[0] - p1[0]) * t).toFixed(2));
-      const py = Number((p1[1] + (p2[1] - p1[1]) * t).toFixed(2));
-      const under = isPointInPolygon([px, py], poly);
-      if (curUnder === null) { curUnder = under; curPts.push([px, py]); }
-      else if (under === curUnder) curPts.push([px, py]);
-      else { curPts.push([px, py]); runs.push({ under: curUnder, pts: dedupeWaypoints(curPts) }); curUnder = under; curPts = [[px, py]]; }
-    }
-  }
-  if (curPts.length >= 2) runs.push({ under: curUnder, pts: dedupeWaypoints(curPts) });
-  return runs;
-}
-
 function appendStandardRoutePolyline(pts) {
   if (!pts || pts.length < 2) return;
   const ptsStr = pts.map(p => `${p[0]},${p[1]}`).join(" ");
@@ -3182,6 +3139,30 @@ function appendUnderpassRoutePolyline(pts) {
   routeLayer.appendChild(casing); routeLayer.appendChild(line);
 }
 
+// 経路の waypoints の中から指定ノード座標に一致するインデックスを返す
+function findWaypointIndexByNode(waypoints, nodeId) {
+  const nd = NAV_NODES[nodeId];
+  if (!nd || !waypoints) return -1;
+  let bestIdx = -1, bestD = Infinity;
+  waypoints.forEach((pt, idx) => {
+    const d = Math.hypot(pt[0] - nd.x, pt[1] - nd.y);
+    if (d < bestD) { bestD = d; bestIdx = idx; }
+  });
+  return bestD < 1.2 ? bestIdx : -1;
+}
+
+// VIP席から2Fグッズ売場へ向かう際の「GATE 5 ➔ 体育室下側入口（GYM_DOOR_S）」トンネル区間インデックスを算出
+function findVipTunnelRangeIndices(waypoints, nodePath) {
+  if (stateSel.floor !== "VIP" || !nodePath || !waypoints) return null;
+  if (!nodePath.includes("GATE_5") || !nodePath.includes("GYM_DOOR_S")) return null;
+  const startIdx = findWaypointIndexByNode(waypoints, "GATE_5");
+  const endIdx   = findWaypointIndexByNode(waypoints, "GYM_DOOR_S");
+  if (startIdx >= 0 && endIdx > startIdx) {
+    return { startIdx, endIdx };
+  }
+  return null;
+}
+
 function renderVip3FTo2FUnderpassBadges(nodePath) {
   if (stateSel.floor !== "VIP" || !nodePath) return;
   const useLeft = nodePath.includes("AISLE_3F_G_M"), useRight = nodePath.includes("AISLE_3F_G_E");
@@ -3199,26 +3180,27 @@ function renderVip3FTo2FUnderpassBadges(nodePath) {
       <text y="-1.1" font-size="0.98" fill="#475569">GATE</text>
       <text y="1.6" font-size="1.9" fill="#0f172a">5</text>
     </g>
-    <g transform="translate(213.5, 130.5)">
+    <g transform="translate(216.0, 129.0)">
       <rect x="-19.5" y="-2.6" width="39" height="5.2" rx="1.5" fill="rgba(255,255,255,0.92)" stroke="#3b82f6" stroke-width="0.45" stroke-dasharray="1.1 0.7"/>
-      <text y="0.2" font-size="1.38" fill="#1d4ed8" dominant-baseline="middle">※3Fラウンジの階下(2F)を通過</text>
+      <text y="0.2" font-size="1.38" fill="#1d4ed8" dominant-baseline="middle">※階下(2Fロビー)を通過</text>
     </g>
   `;
   dynamicToiletLayer.appendChild(helperG);
 }
 
-function drawRouteOnMap(pointsArray, destLabel, subLabel = "目的地", autoFit = true, split3FIndex = -1) {
+function drawRouteOnMap(pointsArray, destLabel, subLabel = "目的地", autoFit = true, tunnelRange = null) {
   routeLayer.innerHTML = ""; destPinGroup.innerHTML = "";
   if (!pointsArray || pointsArray.length < 2) return;
 
-  if (split3FIndex > 0 && split3FIndex < pointsArray.length) {
-    const upper3FPts = pointsArray.slice(0, split3FIndex + 1);
-    const lower2FPts = pointsArray.slice(split3FIndex);
-    splitPolylineByPolygon(lower2FPts, VIP_LOUNGE_POLY).forEach(run => {
-      if (run.under) appendUnderpassRoutePolyline(run.pts);
-      else appendStandardRoutePolyline(run.pts);
-    });
-    appendStandardRoutePolyline(upper3FPts);
+  // ★ GATE 5 から 体育室入口（GYM_DOOR_S）までを一貫してトンネル点線で描画し、その前後（お席〜GATE 5 と 体育室入口〜ピン）は鮮明な通常破線で描画！
+  if (tunnelRange && tunnelRange.startIdx >= 0 && tunnelRange.endIdx > tunnelRange.startIdx) {
+    const beforeTunnelPts = pointsArray.slice(0, tunnelRange.startIdx + 1);
+    const tunnelPts       = pointsArray.slice(tunnelRange.startIdx, tunnelRange.endIdx + 1);
+    const afterTunnelPts  = pointsArray.slice(tunnelRange.endIdx);
+
+    appendUnderpassRoutePolyline(tunnelPts);
+    appendStandardRoutePolyline(beforeTunnelPts);
+    appendStandardRoutePolyline(afterTunnelPts);
   } else {
     appendStandardRoutePolyline(pointsArray);
   }
@@ -3274,19 +3256,6 @@ function findNearestFacility(type) {
   if (nearest) showSpecificFacilityRoute(nearest);
 }
 
-function findVip3FStairSplitIndex(waypoints, nodePath) {
-  if (stateSel.floor !== "VIP" || !nodePath) return -1;
-  const stairId = nodePath.includes("AISLE_3F_G_M") ? "AISLE_3F_G_M" : (nodePath.includes("AISLE_3F_G_E") ? "AISLE_3F_G_E" : null);
-  if (!stairId) return -1;
-  const stairNode = NAV_NODES[stairId];
-  let bestIdx = -1, bestD = Infinity;
-  waypoints.forEach((pt, idx) => {
-    const d = Math.hypot(pt[0] - stairNode.x, pt[1] - stairNode.y);
-    if (d < bestD) { bestD = d; bestIdx = idx; }
-  });
-  return bestD < 1.5 ? bestIdx : -1;
-}
-
 function showSpecificFacilityRoute(fac) {
   if (!currentTargetSeat) return;
   const nav = computeSeatToNodeNavigation(currentTargetSeat, fac.nodeId);
@@ -3307,7 +3276,7 @@ function showSpecificFacilityRoute(fac) {
     if (nav.nodePath.includes("GYM_DOOR_NW")) routeNote = "バック側の連絡通路をそのまま東（右）へまっすぐ直進し、「GATE 11」奥の体育室左上入口から直接入れます。";
     else if (currentTargetSeat.f === "VIP") {
       const stairDesc = nav.nodePath.includes("AISLE_3F_G_M") ? "すぐ左横にある3FメインサイドG中央の階段" : "3FメインサイドG東端（ラウンジ手前）の最寄り階段";
-      routeNote = `${stairDesc}から2F通路へ降り、「GATE 5」から3Fラウンジの階下にある「2F ロビー」を通って体育室（2F）の下側入口へ進みます。`;
+      routeNote = `${stairDesc}から2F通路へ降り、「GATE 5」から階下の「2F ロビー」を通って2F体育室の下側入口へ進みます。`;
     } else routeNote = "「GATE 5」から一度「2F ロビー」へ出て、体育室の下側入口から段差なく入ります。";
   }
 
@@ -3319,7 +3288,8 @@ function showSpecificFacilityRoute(fac) {
     <div style="font-size:0.84rem; color:#1e40af; font-weight:bold; margin-bottom:4px; display:flex; align-items:center; gap:5px;">${getInlineSvgIcon("route", 15, "#1e40af")} 目安時間：${walkTime}（場所：${fac.floor}）</div>
     <p style="margin:0; font-size:0.84rem; color:#1e293b; line-height:1.5;">${routeNote}</p>
   `;
-  drawRouteOnMap(nav.waypoints, fac.name.split("（")[0], "周辺施設", true, findVip3FStairSplitIndex(nav.waypoints, nav.nodePath));
+  const tunnelRange = findVipTunnelRangeIndices(nav.waypoints, nav.nodePath);
+  drawRouteOnMap(nav.waypoints, fac.name.split("（")[0], "周辺施設", true, tunnelRange);
 }
 
 function routeToSpot(spotId) {
@@ -3342,7 +3312,8 @@ function routeToSpot(spotId) {
     <div style="font-size:0.84rem; color:#1e40af; font-weight:bold; margin-bottom:4px; display:flex; align-items:center; gap:5px;">${getInlineSvgIcon("route", 15, "#1e40af")} 目安時間：${estMin <= 1 ? "歩いて約1分" : `歩いて約${estMin}分`}（${sp.place}）</div>
     <p style="margin:0; font-size:0.84rem; color:#1e293b; line-height:1.5;">${sp.desc}</p>
   `;
-  drawRouteOnMap(nav.waypoints, sp.title.split("（")[0], "施設・ブース", true, findVip3FStairSplitIndex(nav.waypoints, nav.nodePath));
+  const tunnelRange = findVipTunnelRangeIndices(nav.waypoints, nav.nodePath);
+  drawRouteOnMap(nav.waypoints, sp.title.split("（")[0], "施設・ブース", true, tunnelRange);
 }
 
 function switchNavTab(tab) {
